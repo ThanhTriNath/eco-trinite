@@ -1,8 +1,33 @@
 # Éco-Trinité – Institution Sainte-Trinité
 
+<p align="center">
+  <img src="Logo-Institution-Saint-Trinite - Copie.webp" alt="Logo Institution Sainte-Trinité" width="260">
+</p>
+
 > Projets portés par les éco-délégués
 
 [Ouvrir le site Éco-Trinité](https://thanhtrinath.github.io/eco-trinite/)
+
+## Aperçu du site
+
+<table>
+  <tr>
+    <td align="center"><img src="Accueil.png" alt="Page d'accueil"><br><strong>Accueil</strong></td>
+    <td align="center"><img src="Menu.png" alt="Menu principal"><br><strong>Menu</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="L'equipe eco.png" alt="Page de l'équipe éco"><br><strong>L'équipe éco</strong></td>
+    <td align="center"><img src="Nos projets.png" alt="Page des projets"><br><strong>Nos projets</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Actions.png" alt="Page des actions"><br><strong>Actions</strong></td>
+    <td align="center"><img src="Agenda.png" alt="Page de l'agenda"><br><strong>Agenda</strong></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="Galerie.png" alt="Page galerie"><br><strong>Galerie</strong></td>
+    <td align="center"><img src="Contact.png" alt="Page contact"><br><strong>Contact</strong></td>
+  </tr>
+</table>
 
 ## Navigation
 
